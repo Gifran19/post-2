@@ -1,0 +1,26 @@
+<resources>
+    <string name="app_name">post-2</string>
+    <string name="Judul"> Stories App</string>
+    <string name="Text1"> 1. Keindahan Tersembunyi Gunung Merbabu</string>
+    <string name="DesT1">Gunung Bromo adalah gunung berapi aktif di Jawa Timur, terkenal dengan pemandangan matahari terbitnya yang legendaris
+        dan lautan pasir seluas 10 km persegi di sekelilingnya.Berada di dalam kawasan Taman Nasional Bromo Tengger Semeru, gunung ini menjadi
+        destinasi wisata ikonik di Jawa Timur yang dikelilingi oleh kaldera dan beberapa gunung lainseperti Gunung Batok dan Gunung Semeru.</string>
+    <string name="Btn1"> Menarik </string>
+    <string name="Btn2"> Tidak Menarik</string>
+    <string name="Text2">2. Keindahan Gunung Prau</string>
+    <string name="DesTex2">Gunung Prau adalah gunung di Dataran Tinggi Dieng, Jawa Tengah, dengan ketinggian sekitar \(2.565\) hingga \(2.590\) mdpl,
+        yang dikenal karena pemandangannya yang indah danjalur pendakiannya yang relatif ramah bagi pendaki pemula.Puncaknya menawarkan panorama berupa
+        hamparan padang rumput luas, sabana, dan pemandangan matahari terbit (sunrise) yang spektakulerdengan latar belakang gunung-gunung lain seperti
+        Sindoro dan Sumbing.</string>
+    <string name="Text3">3. Keindahan Gunung Bismo</string>
+    <string name="DesTex3">Gunung Prau adalah gunung di Dataran Tinggi Dieng, Jawa Tengah, dengan ketinggian sekitar \(2.565\) hingga \(2.590\) mdpl,
+        yang dikenal karena pemandangannya yang indah danjalur pendakiannya yang relatif ramah bagi pendaki pemula.Puncaknya menawarkan panorama berupa
+        hamparan padang rumput luas, sabana, dan pemandangan matahari terbit (sunrise) yang spektakulerdengan latar belakang gunung-gunung lain seperti
+        Sindoro dan Sumbing.</string>
+    <string name="Text4">4. Keindahan Gunung Kembang</string>
+    <string name="DesTex4">Gunung Prau adalah gunung di Dataran Tinggi Dieng, Jawa Tengah, dengan ketinggian sekitar \(2.565\) hingga \(2.590\) mdpl,
+        yang dikenal karena pemandangannya yang indah danjalur pendakiannya yang relatif ramah bagi pendaki pemula.Puncaknya menawarkan panorama berupa
+        hamparan padang rumput luas, sabana, dan pemandangan matahari terbit (sunrise) yang spektakulerdengan latar belakang gunung-gunung lain seperti
+        Sindoro dan Sumbing.</string>
+
+</resources>
